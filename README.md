@@ -13,6 +13,28 @@
 
 ---
 
+## 开源贡献
+
+- **[Decepticon](https://github.com/BitterSecurity/Decepticon)** · 修复了 5 条 MiniMax 路由忽略 `MINIMAX_API_BASE` 的问题，并补充回归测试。用户现在可以在 LiteLLM 中指定中国大陆 API 地址，默认仍连接国际站。[#1782](https://github.com/BitterSecurity/Decepticon/pull/1782) 已合入 `main`。
+- **[bili-music](https://github.com/Jmiao11/bili-music)** · 让 AI 推荐功能兼容 [OpenAI 和 Anthropic 的三种接口](https://github.com/Jmiao11/bili-music/pull/28)，并重构「发现音乐」首页，支持[按频道浏览和即时搜索](https://github.com/Jmiao11/bili-music/pull/79)。
+
+<!-- contributions:start -->
+已有 **2** 个公开项目合并了我提交的 [**15 个 PR**](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aliyu-1028+-user%3Aliyu-1028&type=pullrequests)。
+
+<details>
+<summary>最近合并的 5 个 PR</summary>
+
+| 合并日期 | 项目 | PR |
+| --- | --- | --- |
+| 2026-12-25 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [#1782 fix\(litellm\): honor MINIMAX\_API\_BASE for native MiniMax routes](https://github.com/BitterSecurity/Decepticon/pull/1782) |
+| 2026-12-16 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#79 feat\(ui\): 重构发现音乐首页，增加独立音乐频道与顶栏即时搜索](https://github.com/Jmiao11/bili-music/pull/79) |
+| 2026-11-04 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#72 fix\(player\): 修复拖动进度条后无法从指定时间播放](https://github.com/Jmiao11/bili-music/pull/72) |
+| 2026-10-26 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#70 feat\(home\): 提示 GitHub 新版本并跳转发布页下载](https://github.com/Jmiao11/bili-music/pull/70) |
+| 2026-10-20 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#63 chore\(node\): 固定 Node.js 22.23.3 并添加 .nvmrc](https://github.com/Jmiao11/bili-music/pull/63) |
+
+</details>
+<!-- contributions:end -->
+
 ## Languages and Tools
 
 <div>
