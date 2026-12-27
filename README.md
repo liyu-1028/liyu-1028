@@ -15,7 +15,9 @@
 
 ## 开源贡献
 
-- **[Decepticon](https://github.com/BitterSecurity/Decepticon)** · 修复了 5 条 MiniMax 路由忽略 `MINIMAX_API_BASE` 的问题，并补充回归测试。用户现在可以在 LiteLLM 中指定中国大陆 API 地址，默认仍连接国际站。[#1782](https://github.com/BitterSecurity/Decepticon/pull/1782) 已合入 `main`。
+- **[Decepticon](https://github.com/BitterSecurity/Decepticon)** · 以下修复均已合入 `main`，并补充了回归测试。
+  - [#1832](https://github.com/BitterSecurity/Decepticon/pull/1832) · 修复了取消初始化仍会改写 `.env` 的问题。现在只有在用户确认保存时，配置向导才会写入缺失的 BloodHound CE 凭据。
+  - [#1782](https://github.com/BitterSecurity/Decepticon/pull/1782) · 修复了 5 条 MiniMax 路由忽略 `MINIMAX_API_BASE` 的问题。用户可以在 LiteLLM 中指定中国大陆 API 地址，默认仍连接国际站。
 - **[bili-music](https://github.com/Jmiao11/bili-music)** · 让 AI 推荐功能兼容 [OpenAI 和 Anthropic 的三种接口](https://github.com/Jmiao11/bili-music/pull/28)，并重构「发现音乐」首页，支持[按频道浏览和即时搜索](https://github.com/Jmiao11/bili-music/pull/79)。
 
 <!-- contributions:start -->
