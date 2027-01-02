@@ -21,18 +21,18 @@
 - **[bili-music](https://github.com/Jmiao11/bili-music)** · 让 AI 推荐功能兼容 [OpenAI 和 Anthropic 的三种接口](https://github.com/Jmiao11/bili-music/pull/28)，并重构「发现音乐」首页，支持[按频道浏览和即时搜索](https://github.com/Jmiao11/bili-music/pull/79)。
 
 <!-- contributions:start -->
-已有 **2** 个公开项目合并了我提交的 [**16 个 PR**](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aliyu-1028+-user%3Aliyu-1028&type=pullrequests)。
+已有 **2** 个公开项目合并了我提交的 [**17 个 PR**](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aliyu-1028+-user%3Aliyu-1028&type=pullrequests)。
 
 <details>
 <summary>最近合并的 5 个 PR</summary>
 
 | 合并日期 | 项目 | PR |
 | --- | --- | --- |
+| 2027-01-02 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#80 fix\(search\): 修复移动端旧词覆盖输入，避免重开搜索时重复请求](https://github.com/Jmiao11/bili-music/pull/80) |
 | 2026-12-25 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [#1832 fix\(onboard\): defer BHCE credential repair until setup saves](https://github.com/BitterSecurity/Decepticon/pull/1832) |
 | 2026-12-25 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [#1782 fix\(litellm\): honor MINIMAX\_API\_BASE for native MiniMax routes](https://github.com/BitterSecurity/Decepticon/pull/1782) |
 | 2026-12-16 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#79 feat\(ui\): 重构发现音乐首页，增加独立音乐频道与顶栏即时搜索](https://github.com/Jmiao11/bili-music/pull/79) |
 | 2026-11-04 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#72 fix\(player\): 修复拖动进度条后无法从指定时间播放](https://github.com/Jmiao11/bili-music/pull/72) |
-| 2026-10-26 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | [#70 feat\(home\): 提示 GitHub 新版本并跳转发布页下载](https://github.com/Jmiao11/bili-music/pull/70) |
 
 </details>
 <!-- contributions:end -->
